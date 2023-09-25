@@ -1,12 +1,12 @@
 # 连接设备
 1、打开小程序：
-
+![](https://github.com/frozenflake/magicplayer/blob/main/images/miniapp.jpg)
 
 2、启用并授权蓝牙；
 
 
 3、选择并连接Magic Player设备；
-
+![](https://github.com/frozenflake/magicplayer/blob/main/images/player_lists.png)
 
 
 # 配置界面
