@@ -40,7 +40,7 @@
 ### Upnp
 # 播放界面
 
-
+![](https://github.com/frozenflake/magicplayer/blob/main/images/player_main.png)
 
 ## 播放控制
 ## 存储列表
@@ -53,3 +53,5 @@
 ![](https://github.com/frozenflake/magicplayer/blob/main/images/playlists.png)
 
 ## 播放队列
+
+![](https://github.com/frozenflake/magicplayer/blob/main/images/queue.png)
